@@ -1,0 +1,51 @@
+export const mainTheme = {
+  token: { fontFamily: "adineuePRO, __adineuePRO_Fallback" },
+  components: {
+    Form: {
+      colorError: "#F5382C",
+    },
+    Checkbox: {
+      colorPrimary: "#FFB31F",
+      colorPrimaryHover: "#FFB31F",
+    },
+    Select: {
+      colorBgContainer: "rgba(0,0,0,0)",
+      fontSize: 20,
+      optionSelectedColor: "#F9FAFB",
+      optionSelectedBg: "#FFB31F",
+      optionActiveBg: "#FFB31F",
+      optionActiveColor: "#F9FAFB",
+      colorBorder: "#E6E7E6",
+      colorBgElevated: "#F9FAFB",
+      selectorBg: "#F9FAFB",
+      colorText: "#0B0B0B",
+      colorTextPlaceholder: "rgb(0, 0, 0,0.5)",
+      // activeOutlineColor: "#D3EBE7",
+      // activeBorderColor: "#D3EBE7",
+      hoverBorderColor: "#D3EBE7",
+    },
+    DatePicker: {
+      fontSize: 20,
+      colorBorder: "rgb(0, 0, 0,0.5)",
+      colorTextPlaceholder: "rgb(0, 0, 0,0.5)",
+    },
+    Upload: {
+      colorFillAlter: "rgba(0,0,0,0)",
+      colorBorder: "#D3EBE7",
+      colorBorderHover: "#D3EBE7",
+      colorText: "#D3EBE7",
+    },
+    Table: {
+      headerBg: "#b8c1c355",
+      colorBgContainer: "#FDFDFD",
+      colorText: "#0B0B0B",
+      borderColor: "#DFE1E3",
+      headerColor: "#0B0B0B",
+      fontSize: 18,
+      footerColor: "#FDFDFD",
+      // marginXXS: 4,
+      colorLinkActive: "#FDFDFD",
+      headerSplitColor: "#0B0B0B",
+    },
+  },
+};
